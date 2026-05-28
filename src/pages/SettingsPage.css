@@ -1,0 +1,296 @@
+.settings-main {
+  background: #f5f4f8;
+}
+
+.settings-layout {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 18px;
+  padding: 0 8px 24px;
+  align-items: start;
+}
+
+.profile-card {
+  background: #fff;
+  border: 1px solid #ece8f4;
+  border-radius: 12px;
+  padding: 16px;
+  display: grid;
+  justify-items: center;
+}
+
+.profile-avatar {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffd3b8, #5b2a86);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.profile-name {
+  margin: 10px 0 2px;
+  font-size: 16px;
+  color: #2f2b3a;
+  font-weight: 700;
+}
+
+.profile-role {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: #7a748a;
+}
+
+.completion {
+  width: 100%;
+  background: #fbfafd;
+  border: 1px solid #eee8f7;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.completion-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: #7b748c;
+}
+
+.completion-head strong {
+  color: #5b2a86;
+  font-size: 12px;
+}
+
+.completion-bar {
+  margin-top: 8px;
+  height: 4px;
+  border-radius: 999px;
+  background: #e8e0da;
+}
+
+.completion-bar span {
+  display: block;
+  height: 100%;
+  width: 78%;
+  border-radius: inherit;
+  background: #d6b899;
+}
+
+.settings-menu {
+  margin-top: 14px;
+  background: #fff;
+  border: 1px solid #ece8f4;
+  border-radius: 12px;
+  padding: 8px;
+  display: grid;
+  gap: 6px;
+}
+
+.settings-menu button {
+  height: 40px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  text-align: left;
+  padding: 0 12px;
+  font-size: 13px;
+  color: #615a73;
+  cursor: pointer;
+}
+
+.settings-menu button.active {
+  background: #f3edf9;
+  color: #5b2a86;
+  font-weight: 700;
+}
+
+.settings-right {
+  display: grid;
+  gap: 18px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #ece8f4;
+  border-radius: 12px;
+  padding: 18px;
+  display: grid;
+  row-gap: 14px;
+}
+
+.panel-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.panel-head h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #2f2b3a;
+}
+
+.panel-head p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #7a748a;
+}
+
+.panel-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid #ebe2f7;
+  background: #fbf8ff;
+  display: grid;
+  place-items: center;
+  color: #b59bd7;
+  flex-shrink: 0;
+}
+
+.settings-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.settings-field {
+  display: grid;
+  gap: 6px;
+}
+
+.settings-field label {
+  display: block;
+  font-size: 12px;
+  color: #7a748a;
+}
+
+.settings-field input,
+.settings-field textarea {
+  border: 1px solid #e8e1f3;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  outline: none;
+  color: #3a3447;
+  background: #fff;
+  width: 100%;
+}
+
+.settings-field input {
+  height: 40px;
+}
+
+.settings-field textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.panel-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.panel-actions.right {
+  justify-content: flex-end;
+}
+
+.ghost,
+.primary {
+  height: 38px;
+  border-radius: 10px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ghost {
+  border: 1px solid #e2d8ef;
+  background: #fff;
+  color: #5b2a86;
+}
+
+.primary {
+  border: none;
+  background: #5b2a86;
+  color: #fff;
+}
+
+.twofa {
+  background: #fbfafd;
+  border: 1px solid #eee8f7;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.twofa-left strong {
+  display: block;
+  font-size: 13px;
+  color: #2f2b3a;
+}
+
+.twofa-left span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #7a748a;
+}
+
+.toggle {
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: #e3deea;
+  position: relative;
+}
+
+.toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle span {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.18s ease;
+}
+
+.toggle input:checked + span {
+  transform: translateX(20px);
+  background: #fff;
+}
+
+.toggle input:checked {
+  outline: none;
+}
+
+.toggle:has(input:checked) {
+  background: #5b2a86;
+}
+
+@media (max-width: 1100px) {
+  .settings-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+

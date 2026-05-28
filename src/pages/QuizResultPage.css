@@ -1,0 +1,141 @@
+.quiz-result-main {
+  background: #f5f4f8;
+}
+
+.quiz-result-layout {
+  margin-top: 22px;
+  padding: 0 8px 24px;
+  max-width: 1220px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.result-main-card {
+  background: #fff;
+  border: 1px solid #ece8f4;
+  border-radius: 10px;
+  padding: 24px;
+  position: relative;
+  min-height: 290px;
+  padding-bottom: 30px;
+}
+
+.result-label {
+  margin: 0;
+  color: #7c748e;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.result-main-card h1 {
+  margin: 14px 0 10px;
+  color: #4d1f79;
+  font-size: 34px;
+}
+
+.result-description {
+  margin: 0;
+  color: #6a647b;
+  font-size: 16px;
+  line-height: 1.35;
+  max-width: 380px;
+  padding-top: 18px;
+}
+
+.result-description__line2 {
+  display: inline-block;
+  margin-top: 6px;
+  color: #6a647b;
+}
+
+.result-actions {
+  margin-top: 98px;
+  display: flex;
+  gap: 12px;
+}
+
+.continue-btn,
+.retake-btn {
+  height: 40px;
+  border-radius: 10px;
+  padding: 0 24px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.continue-btn {
+  border: none;
+  background: #5b2a86;
+  color: #fff;
+}
+
+.retake-btn {
+  border: 1px solid #d8d1e6;
+  background: #fff;
+  color: #5b2a86;
+}
+
+.score-ring {
+  position: absolute;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-45%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 7px solid #7a48ad;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.score-ring strong {
+  color: #4d1f79;
+  font-size: 40px;
+  line-height: 1;
+}
+
+.score-ring span {
+  color: #6b647b;
+  font-size: 12px;
+  margin-top: -6px;
+}
+
+.result-side-cards {
+  display: grid;
+  gap: 16px;
+}
+
+.metric-card {
+  background: #fff;
+  border: 1px solid #ece8f4;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.metric-card p {
+  margin: 0;
+  color: #7b748c;
+  font-size: 14px;
+}
+
+.metric-card strong {
+  display: inline-block;
+  margin-top: 4px;
+  color: #2e2a39;
+  font-size: 34px;
+}
+
+.metric-card span {
+  margin-left: 4px;
+  color: #7b748c;
+  font-size: 14px;
+}
+
+@media (max-width: 1100px) {
+  .quiz-result-layout {
+    grid-template-columns: 1fr;
+  }
+}

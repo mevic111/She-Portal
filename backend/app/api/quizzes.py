@@ -13,6 +13,7 @@ from app.schemas.quiz import (
 )
 
 router = APIRouter(prefix="/quizzes", tags=["Quizzes"])
+COURSE_COMPLETION_SCORE = 60
 
 @router.get("/{quiz_id}/start", response_model=QuizStartResponse)
 def start_quiz(
@@ -105,6 +106,19 @@ def submit_quiz(
     attempt.passed = passed
     attempt.answers = request.answers
     attempt.completed_at = datetime.utcnow()
+
+    # Mark enrollment completed when quiz score reaches threshold.
+    if score >= COURSE_COMPLETION_SCORE:
+        course_id = attempt.quiz.module.course_id
+        enrollment = db.query(Enrollment).filter(
+            Enrollment.user_id == current_user.id,
+            Enrollment.course_id == course_id
+        ).first()
+        if enrollment:
+            enrollment.overall_progress = 100
+            enrollment.is_completed = True
+            if not enrollment.completed_at:
+                enrollment.completed_at = datetime.utcnow()
     
     db.commit()
     

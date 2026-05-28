@@ -18,6 +18,7 @@ class LessonBase(BaseModel):
     is_completed: Optional[bool] = False
 
 class ModuleWithLessons(ModuleBase):
+    quiz_id: Optional[int] = None
     lessons: List[LessonBase] = []
 
 class CourseBase(BaseModel):

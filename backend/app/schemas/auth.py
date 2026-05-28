@@ -11,6 +11,18 @@ class RegisterRequest(BaseModel):
     password: str
     confirm_password: str
 
+class AdminCreateRequest(BaseModel):
+    email: EmailStr
+    full_name: str
+    password: str
+    confirm_password: str
+
+class StudentCreateRequest(BaseModel):
+    email: EmailStr
+    full_name: str
+    password: str
+    confirm_password: str
+
 class TokenResponse(BaseModel):
     access_token: str
     refresh_token: str

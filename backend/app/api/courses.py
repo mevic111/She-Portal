@@ -112,11 +112,13 @@ def get_course_detail(
                 order=lesson.order,
                 is_completed=progress_records.get(lesson.id, False)
             ))
+        module_quiz = module.quizzes[0] if module.quizzes else None
         modules_with_lessons.append(ModuleWithLessons(
             id=module.id,
             title=module.title,
             description=module.description,
             order=module.order,
+            quiz_id=module_quiz.id if module_quiz else None,
             lessons=lessons
         ))
     
